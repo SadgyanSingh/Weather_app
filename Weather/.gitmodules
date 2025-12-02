@@ -1,0 +1,3 @@
+[submodule "Weather"]
+	path = Weather
+	url = https://github.com/Kartikpatidar0006/Weather.git
